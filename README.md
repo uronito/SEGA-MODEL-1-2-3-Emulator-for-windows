@@ -144,7 +144,7 @@ The usual MAME-style romsets work as they are, including clones and regional ver
 - **Upscalers**: **AMD FidelityFX Super Resolution 1** (FSR) and **Qualcomm Snapdragon Game Super Resolution** (SGSR) enlarge a lower render resolution along its edges instead of blurring it; **contrast-adaptive sharpening**.
 - **Widescreen 16:9** (F9): in the 3D views the game draws the extra field of view on both sides — more world, not stretched — while the 2D text and HUD stay in the middle. Per-game rules decide where it applies (races yes, menus no).
 - **Screen shape**: 4:3, stretch, integer scaling, picture scaling and shape also from the pause menu.
-- **Colour**: saturation and gamma (per channel).
+- **Colour per game**: brightness, contrast, gamma and saturation for every system, and each game can keep its own (from the game's settings, or live in the pause menu's Colour tab with "Keep as this game's settings"). They work with every shader. Model 1 and 2 also keep the original emulator's gamma per channel.
 
 ![Widescreen 16:9: more track on both sides, the HUD in the middle](images/widescreen-16-9.jpg)
 
@@ -199,7 +199,7 @@ Plug an LED strip (an ESP32 running **WLED** over the network, or any **Adalight
 
 ![Pause menu](images/pause-save-states.jpg)
 
-Esc (or a pad's menu button) opens a menu over the game with almost everything at hand, live: save and load states, the shader and its strengths, upscaler, resolution, antialiasing, picture shape and scaling, the steering assist, force feedback strength, LED strip brightness, cheats, controls, reset. Changes can be kept as **this game's own settings** with one tap.
+Esc (or a pad's menu button) opens a menu over the game with almost everything at hand, live: save and load states, the shader and its strengths, the colour (brightness, contrast, gamma, saturation), upscaler, resolution, antialiasing, picture shape and scaling, the steering assist, force feedback strength, LED strip brightness, cheats, controls, reset. Changes can be kept as **this game's own settings** with one tap.
 
 The cabinet's **Test** and **Service** buttons are there too, to open a game's own settings (difficulty, match time, sound, coins) without a keyboard: in the service menu, Service moves and Test chooses. They can also be given a pad button in **Controls**, and on Android they appear among the touch buttons. On the keyboard they are F2 and F1.
 
@@ -290,7 +290,7 @@ El emulador es el mismo programa en Windows y en Android, fotograma a fotograma:
 
 - **Tres sistemas**: Model 1, Model 2 (2A, 2B y 2C) y Model 3, con sus juegos y versiones (ver la tabla de arriba). El lanzador marca cada juego: verde funciona, amarillo sin probar, rojo faltan ficheros.
 - **Lanzador**: cuadrícula de carátulas (los flyers originales, descargados solos), pestañas por sistema, favoritos, recientes, búsqueda, panel de cada juego con "continuar desde la ranura", comprobación de ROMs, ajustes por sistema y **ajustes propios de cada juego**, ratón, teclado, mando o pantalla táctil, tamaño de interfaz, tema claro y oscuro, **seis idiomas** y una explicación debajo de cada opción.
-- **Imagen**: resolución hasta 4K y más (o por debajo de 1x para GPUs modestas), multimuestreo hasta 8x y FXAA, filtrado de texturas, **Model 3 por GPU con Vulkan**, **shaders** (scanlines, CRT, CRT Deluxe, bloom, cine, remaster, monitores arcade, los tuyos en GLSL), **escaladores FSR 1 y SGSR**, nitidez adaptativa, **panorámico 16:9 real** (más campo de visión, no estirado), forma de pantalla y escalado entero, saturación y gamma.
+- **Imagen**: resolución hasta 4K y más (o por debajo de 1x para GPUs modestas), multimuestreo hasta 8x y FXAA, filtrado de texturas, **Model 3 por GPU con Vulkan**, **shaders** (scanlines, CRT, CRT Deluxe, bloom, cine, remaster, monitores arcade, los tuyos en GLSL), **escaladores FSR 1 y SGSR**, nitidez adaptativa, **panorámico 16:9 real** (más campo de visión, no estirado), forma de pantalla y escalado entero, y **color por juego**: brillo, contraste, gamma y saturación para cada sistema y cada juego (también en directo en la pestaña Color del menú de pausa).
 - **Controles**: teclado y cualquier mando, reasignación por juego, **volantes**, **asistencia de dirección** para sticks y teclas, cambio en H o secuencial, **pistolas de luz** con ratón, stick, **dos pistolas o dos ratones cada uno con su mira** y **GUN4IR** con solenoide y vibración.
 - **Force feedback**: el motor del volante de la máquina emulado (centrado, empujes, resistencia, tirones) en tu volante, con fuerza ajustable 0–200%; vibración en mandos sin force feedback; vibración al recibir disparos y retroceso en los juegos de pistola.
 - **Tiras de LEDs** (WLED por red o Adalight por USB): **cuentarrevoluciones** en los juegos de coches, **fogonazo de cada disparo**, **rojo al recibir un impacto** y la **barra de balas que te quedan** (parpadea al quedarte sin balas) en los de pistola; colores por juego y botón Probar.
