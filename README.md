@@ -1,5 +1,8 @@
 # SEGA MODEL 1&2&3 Emulator for Windows
 
+<h1 align="center">🔥 SEGA CHIHIRO — COMING SOON!!! 🔥</h1>
+<h3 align="center">The next board joins the emulator. First up: <b>Virtua Cop 3</b>.</h3>
+
 **Sega's 90s arcade boards — Model 1, Model 2 and Model 3 — in one emulator, by uronito (Alberto V).**
 Virtua Racing, Daytona USA, Sega Rally, Virtua Fighter 2 and 3, Scud Race, Daytona USA 2, Virtua Cop, The House of the Dead, The Lost World and many more, with a modern launcher, shaders, widescreen, rewind, save states, network play, force feedback, light guns and LED strips.
 
@@ -250,6 +253,9 @@ The emulator is © 2026 uronito (Alberto V), all rights reserved. You may downlo
 ---
 
 ## Español
+
+<h1 align="center">🔥 SEGA CHIHIRO — ¡MUY PRONTO!!! 🔥</h1>
+<h3 align="center">La siguiente placa llega al emulador. La primera: <b>Virtua Cop 3</b>.</h3>
 
 **Las placas recreativas de Sega de los 90 — Model 1, Model 2 y Model 3 — en un solo emulador, por uronito (Alberto V).**
 Virtua Racing, Daytona USA, Sega Rally, Virtua Fighter 2 y 3, Scud Race, Daytona USA 2, Virtua Cop, The House of the Dead, The Lost World y muchos más, con un lanzador moderno, shaders, pantalla panorámica, rebobinado, partidas guardadas, juego en red, force feedback, pistolas de luz y tiras de LEDs.
